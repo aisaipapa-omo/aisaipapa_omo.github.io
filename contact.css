@@ -1,0 +1,140 @@
+/* ── Contact page ── */
+.contact-hero {
+  padding: 3.5rem 3rem 1rem;
+  text-align: center;
+}
+
+.contact-hero .hero-badge {
+  margin-bottom: 1.2rem;
+  animation: pop 0.5s ease 0.1s both;
+}
+
+.contact-hero h1 {
+  font-family: 'Fredoka', sans-serif;
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  font-weight: 700;
+  color: var(--black);
+  margin-bottom: 0.8rem;
+}
+
+.contact-hero p {
+  font-size: 0.92rem;
+  color: #6b5847;
+  line-height: 1.9;
+  max-width: 46ch;
+  margin: 0 auto;
+}
+
+.contact-section {
+  padding: 2rem 3rem 5rem;
+  display: flex;
+  justify-content: center;
+}
+
+.contact-card {
+  width: 100%;
+  max-width: 620px;
+  background: var(--white);
+  border: 1.5px solid var(--black);
+  border-radius: 20px;
+  padding: 2.5rem;
+  box-shadow: 0 8px 20px var(--shadow);
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-group label {
+  display: block;
+  font-family: 'Fredoka', sans-serif;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--black);
+  margin-bottom: 0.5rem;
+}
+
+.form-group label .required {
+  display: inline-block;
+  background: var(--pink);
+  color: var(--white);
+  font-size: 0.62rem;
+  font-weight: 700;
+  padding: 0.15rem 0.6rem;
+  border-radius: 50px;
+  margin-left: 0.5rem;
+  vertical-align: middle;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  font-family: 'Noto Sans JP', sans-serif;
+  font-size: 0.92rem;
+  color: var(--black);
+  background: var(--yellow-light);
+  border: 1.5px solid var(--black);
+  border-radius: 14px;
+  padding: 0.85rem 1.1rem;
+  outline: none;
+  transition: box-shadow 0.15s ease, background 0.15s ease;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: #a89685;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  background: var(--white);
+  box-shadow: 0 4px 12px var(--shadow);
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 160px;
+  line-height: 1.7;
+}
+
+.form-submit {
+  display: flex;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+.form-submit .btn-main {
+  border: 1.5px solid var(--black);
+  cursor: pointer;
+  font-family: 'Fredoka', sans-serif;
+}
+
+.form-note {
+  font-size: 0.75rem;
+  color: #999;
+  text-align: center;
+  margin-top: 1.2rem;
+  line-height: 1.7;
+}
+
+.form-success,
+.form-error {
+  display: none;
+  font-family: 'Fredoka', sans-serif;
+  font-size: 0.88rem;
+  font-weight: 600;
+  text-align: center;
+  padding: 0.9rem 1.2rem;
+  border-radius: 14px;
+  border: 1.5px solid var(--black);
+  margin-bottom: 1.5rem;
+}
+
+.form-success.show { display: block; background: var(--yellow-light); color: var(--black); }
+.form-error.show { display: block; background: var(--pink-light); color: var(--black); }
+
+@media (max-width: 768px) {
+  .contact-hero { padding: 2.5rem 1.5rem 0.5rem; }
+  .contact-section { padding: 1.5rem 1.2rem 3rem; }
+  .contact-card { padding: 1.6rem; border-radius: 16px; }
+}
